@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hty4085-maker.github.io/sitemap.xml

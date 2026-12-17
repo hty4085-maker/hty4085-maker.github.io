@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="복잡한 보험을 쉬운 말로. 현대해상 올인(ALL-IN)대리점에서 내 상황에 맞는 보장 점검과 상담을 도와드립니다.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="keywords" content="용인 보험 상담, 기흥구 보험, 보험 점검, 보험 리모델링, 화재보험, 현대해상 올인 대리점">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="현대해상 올인(ALL-IN)대리점">
+  <meta property="og:title" content="현대해상 올인(ALL-IN)대리점 | 보험을 쉽게, 선택은 신중하게">
+  <meta property="og:description" content="용인 기흥구에서 기존 보험 점검, 보장 상담과 화재보험 안내를 돕습니다.">
+  <meta property="og:url" content="https://hty4085-maker.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://hty4085-maker.github.io/">
+  <title>현대해상 올인(ALL-IN)대리점 | 보험을 쉽게, 선택은 신중하게</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "InsuranceAgency",
+      "name": "현대해상 올인(ALL-IN)대리점",
+      "url": "https://hty4085-maker.github.io/",
+      "email": "hty4085@naver.com",
+      "faxNumber": "0507-774-0808",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "동백3로 11번길 53, 리츠타워 6층",
+        "addressLocality": "용인시 기흥구",
+        "addressRegion": "경기도",
+        "addressCountry": "KR"
+      },
+      "sameAs": ["https://blog.naver.com/hty4085"]
+    }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172b3a;
+      --muted: #64737c;
+      --paper: #f8f7f3;
+      --white: #fff;
+      --line: #e5e8e4;
+      --green: #196b57;
+      --green-dark: #105341;
+      --mint: #e3f1e9;
+      --orange: #e9a15c;
+      --serif: "Noto Serif KR", "AppleMyungjo", "Nanum Myeongjo", serif;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 3px solid #e9a15c;
+      outline-offset: 3px;
+    }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .13em; }
+    .section { padding: 104px 0; }
+    .section-heading { max-width: 590px; margin-bottom: 42px; }
+    .section-heading h2 { margin: 10px 0 12px; font: 500 clamp(31px, 4vw, 45px)/1.3 var(--serif); letter-spacing: -.055em; }
+    .section-heading p { max-width: 500px; margin: 0; color: var(--muted); font-size: 15px; }
+    .icon { width: 23px; height: 23px; flex: none; }
+    .topline { height: 4px; background: var(--green); }
+
+    header { position: sticky; z-index: 20; top: 0; background: rgb(248 247 243 / 94%); backdrop-filter: blur(14px); border-bottom: 1px solid rgb(23 43 58 / 7%); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; letter-spacing: -.04em; }
+    .brand-mark { width: 31px; height: 31px; display: grid; place-items: center; color: white; background: var(--green); border-radius: 10px 10px 10px 3px; font: 700 14px var(--serif); }
+    .nav-links { display: flex; align-items: center; gap: 31px; color: #52616a; font-size: 13px; font-weight: 650; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; border: 0; border-radius: 999px; background: var(--green); color: white; font-weight: 750; transition: background .2s, transform .2s; cursor: pointer; }
+    .nav-cta { padding: 11px 18px; font-size: 13px; }
+    .nav-cta:hover, .button:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .menu-toggle { display: none; border: 0; padding: 9px; background: transparent; color: var(--ink); }
+
+    .hero { position: relative; overflow: hidden; padding: 77px 0 80px; }
+    .hero::before { position: absolute; z-index: -1; top: 32px; right: -72px; width: 560px; height: 560px; content: ""; border: 1px solid #e6e8df; border-radius: 50%; }
+    .hero::after { position: absolute; z-index: -1; top: 92px; right: -12px; width: 440px; height: 440px; content: ""; border: 1px solid #e6e8df; border-radius: 50%; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 48px; }
+    .hero-copy { position: relative; z-index: 2; }
+    .hero-copy .eyebrow { display: flex; align-items: center; gap: 9px; }
+    .hero-copy .eyebrow::before { width: 24px; height: 1px; content: ""; background: var(--green); }
+    h1 { margin: 19px 0 22px; font: 500 clamp(42px, 6vw, 68px)/1.24 var(--serif); letter-spacing: -.065em; }
+    h1 span { color: var(--green); }
+    .hero-copy > p { max-width: 450px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.9; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 31px; }
+    .button { min-height: 52px; padding: 0 23px; font-size: 14px; }
+    .button.secondary { border: 1px solid #dfe4df; color: var(--ink); background: transparent; }
+    .button.secondary:hover { border-color: var(--green); color: var(--green); background: white; }
+    .hero-note { display: flex; align-items: center; gap: 7px; margin-top: 27px; color: #7c8587; font-size: 12px; }
+    .hero-note svg { color: var(--green); }
+    .hero-art { position: relative; min-height: 425px; display: grid; place-items: center; }
+    .sun { position: absolute; top: 13px; right: 12%; width: 88px; height: 88px; background: #f4d5b3; border-radius: 50%; }
+    .art-ground { position: absolute; right: 1%; bottom: 32px; width: 100%; height: 185px; border-radius: 50% 50% 10px 10px; background: #e7eee6; }
+    .paper-card { position: relative; z-index: 2; width: min(310px, 78%); padding: 25px 25px 21px; transform: rotate(-4deg); border: 1px solid #e9e9df; border-radius: 13px; background: white; box-shadow: 0 22px 55px rgb(34 54 46 / 12%); }
+    .paper-top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 18px; border-bottom: 1px solid #edf0ec; }
+    .paper-top strong { font: 500 17px var(--serif); }
+    .paper-stamp { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #dce8dd; border-radius: 50%; color: var(--green); }
+    .paper-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 0; border-bottom: 1px solid #f0f1ed; font-size: 12px; }
+    .paper-row span { color: #89928e; }
+    .paper-row strong { font-size: 12px; }
+    .paper-check { display: flex; align-items: center; gap: 8px; padding-top: 17px; color: var(--green); font-size: 11px; font-weight: 750; }
+    .floating-note { position: absolute; z-index: 3; right: 2%; bottom: 57px; display: flex; align-items: center; gap: 11px; padding: 14px 17px; transform: rotate(3deg); border: 1px solid #edf0e9; border-radius: 12px; background: white; box-shadow: 0 10px 30px rgb(34 54 46 / 9%); font-size: 12px; }
+    .floating-note b { color: var(--green); font-size: 15px; }
+    .floating-icon { display: grid; width: 33px; height: 33px; place-items: center; border-radius: 10px; background: var(--mint); color: var(--green); }
+
+    .promise { padding: 25px 0; background: #173b37; color: white; }
+    .promise-inner { display: flex; align-items: flex-start; flex-direction: column; gap: 16px; }
+    .promise-lead { font: 500 clamp(31px, 4vw, 45px)/1.3 var(--serif); letter-spacing: -.055em; }
+    .promise-points { display: flex; align-items: center; gap: clamp(18px, 4vw, 46px); color: #d3e2d9; font-size: 12px; }
+    .promise-points span { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .promise-points svg { color: #9dc8a8; }
+
+    .services { background: white; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .service-card { min-height: 248px; padding: 26px; border: 1px solid var(--line); border-radius: 15px; background: #fff; transition: transform .2s, box-shadow .2s, border-color .2s; }
+    .service-card:hover { transform: translateY(-4px); border-color: #b7d0c0; box-shadow: 0 14px 35px rgb(30 67 52 / 7%); }
+    .service-icon { display: grid; width: 45px; height: 45px; place-items: center; border-radius: 13px; color: var(--green); background: var(--mint); }
+    .service-card h3 { margin: 20px 0 8px; font-size: 18px; letter-spacing: -.04em; }
+    .service-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .service-link { display: inline-flex; align-items: center; gap: 5px; margin-top: 18px; color: var(--green); font-size: 12px; font-weight: 750; }
+
+    .process { background: #f1f3ed; }
+    .process-layout { display: grid; grid-template-columns: .7fr 1.3fr; align-items: start; gap: 70px; }
+    .process-layout .section-heading { position: sticky; top: 120px; }
+    .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .step { min-height: 191px; padding: 23px; border: 1px solid #e2e8de; border-radius: 14px; background: rgb(255 255 255 / 75%); }
+    .step-number { color: #8ca497; font: 600 12px var(--serif); letter-spacing: .08em; }
+    .step h3 { margin: 22px 0 8px; font-size: 16px; }
+    .step p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+
+    .guide-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
+    .guide-feature { position: relative; min-height: 316px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 31px; border-radius: 16px; color: white; background: #1d5d4d; }
+    .guide-feature::after { position: absolute; right: -26px; bottom: -96px; width: 260px; height: 260px; content: ""; border: 1px solid rgb(255 255 255 / 18%); border-radius: 50%; box-shadow: 0 0 0 28px rgb(255 255 255 / 4%), 0 0 0 58px rgb(255 255 255 / 3%); }
+    .guide-feature .eyebrow { color: #b6d6c1; }
+    .guide-feature h3 { position: relative; z-index: 1; max-width: 390px; margin: 15px 0 8px; font: 500 clamp(24px, 3vw, 34px)/1.4 var(--serif); letter-spacing: -.045em; }
+    .guide-feature p { position: relative; z-index: 1; max-width: 390px; margin: 0; color: #d1e0d7; font-size: 13px; }
+    .guide-feature a { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px; margin-top: 24px; color: white; font-size: 12px; font-weight: 750; }
+    .guide-list { display: grid; gap: 12px; }
+    .guide-item { display: flex; align-items: center; gap: 16px; min-height: 96px; padding: 18px; border: 1px solid var(--line); border-radius: 13px; background: white; }
+    .guide-tag { display: grid; width: 51px; height: 51px; flex: none; place-items: center; border-radius: 12px; color: var(--green); background: var(--mint); font: 500 12px var(--serif); }
+    .guide-item h3 { margin: 0 0 4px; font-size: 14px; }
+    .guide-item p { margin: 0; color: var(--muted); font-size: 11px; }
+
+    .faq { background: white; }
+    .faq-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 70px; }
+    .faq-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 21px 0; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--green); font-size: 22px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: -4px 35px 20px 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+
+    .contact { padding: 94px 0; background: #eaf1e9; }
+    .contact-panel { display: grid; grid-template-columns: .9fr 1.1fr; gap: 55px; padding: 45px; border: 1px solid #dce6da; border-radius: 19px; background: #fbfcf9; }
+    .contact-copy h2 { margin: 12px 0; font: 500 clamp(28px, 4vw, 40px)/1.35 var(--serif); letter-spacing: -.05em; }
+    .contact-copy p { margin: 0; color: var(--muted); font-size: 14px; }
+    .contact-promise { display: flex; align-items: center; gap: 9px; margin-top: 25px; color: var(--green); font-size: 12px; font-weight: 700; }
+    .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+    .field { display: grid; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { color: #51615c; font-size: 11px; font-weight: 700; }
+    .field input, .field select { width: 100%; min-height: 46px; padding: 0 13px; border: 1px solid #dfe5de; border-radius: 8px; color: var(--ink); background: white; font-size: 13px; }
+    .field input::placeholder { color: #a4adaa; }
+    .consent { display: flex; align-items: flex-start; gap: 8px; color: #77827d; font-size: 10px; line-height: 1.6; }
+    .consent input { margin-top: 3px; accent-color: var(--green); }
+    .contact-form .button { min-height: 47px; grid-column: 1 / -1; border-radius: 8px; }
+    .form-status { display: none; grid-column: 1 / -1; margin: 0; padding: 11px 13px; border-radius: 8px; color: #744f1d; background: #fff2d9; font-size: 12px; }
+    .form-status.visible { display: block; }
+
+    .designer { background: #f7f8f4; }
+    .designer-grid { display: grid; grid-template-columns: 1fr 1.08fr; gap: 18px; align-items: start; }
+    .designer-form, .design-result { border: 1px solid var(--line); border-radius: 17px; background: white; }
+    .designer-form { padding: 27px; }
+    .designer-result { position: sticky; top: 94px; overflow: hidden; }
+    .designer-form h3, .design-result h3 { margin: 0; font-size: 18px; letter-spacing: -.035em; }
+    .designer-intro { margin: 7px 0 21px; color: var(--muted); font-size: 12px; }
+    .design-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+    .privacy-note { grid-column: 1 / -1; margin: 2px 0 0; padding: 11px 12px; border-radius: 8px; color: #64737c; background: #eef3ef; font-size: 10px; line-height: 1.7; }
+    .coverage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; grid-column: 1 / -1; padding-top: 3px; }
+    .coverage-option { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 54px; padding: 10px 12px; border: 1px solid #dde5de; border-radius: 9px; cursor: pointer; }
+    .coverage-option:has(input:checked) { border-color: #83ad99; background: #f1f7f3; }
+    .coverage-option span { font-size: 12px; font-weight: 700; }
+    .coverage-option input { width: 16px; height: 16px; accent-color: var(--green); }
+    .designer-form .button { width: 100%; min-height: 48px; grid-column: 1 / -1; border-radius: 9px; }
+    .design-result-header { display: flex; align-items: center; justify-content: space-between; padding: 20px 22px; border-bottom: 1px solid var(--line); }
+    .demo-badge { padding: 5px 8px; border-radius: 999px; color: var(--green); background: var(--mint); font-size: 9px; font-weight: 800; }
+    .premium-box { padding: 21px 22px 19px; background: #173b37; color: white; }
+    .premium-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 13px; }
+    .premium-option { min-width: 0; padding: 13px 12px; border: 1px solid rgb(255 255 255 / 17%); border-radius: 10px; background: rgb(255 255 255 / 5%); }
+    .premium-label { min-height: 36px; color: #bfd2c6; font-size: 10px; line-height: 1.55; }
+    .premium-value { display: flex; align-items: baseline; gap: 4px; margin-top: 5px; }
+    .premium-value strong { font: 500 clamp(22px, 2.7vw, 31px)/1.2 var(--serif); }
+    .premium-value span { color: #bfd2c6; font-size: 12px; }
+    .premium-disclaimer { margin: 8px 0 0; color: #9fb7a7; font-size: 9px; line-height: 1.6; }
+    .result-body { padding: 17px 22px 21px; }
+    .profile-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding-bottom: 16px; border-bottom: 1px solid #edf0ec; }
+    .profile-summary div { min-width: 0; }
+    .profile-summary small { display: block; color: #9aa39f; font-size: 9px; }
+    .profile-summary strong { display: block; overflow: hidden; margin-top: 3px; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+    .result-list { display: grid; gap: 0; margin: 8px 0 0; }
+    .result-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; border-bottom: 1px solid #f0f1ed; font-size: 11px; }
+    .result-row span { color: #6f7d77; }
+    .result-row strong { font-size: 12px; }
+    .result-empty { margin: 20px 0 0; color: #9aa39f; text-align: center; font-size: 11px; }
+    .result-action { display: none; width: calc(100% - 44px); margin: 0 22px 22px; }
+    .result-action.visible { display: flex; }
+
+    footer { padding: 39px 0 31px; color: #8a9690; background: #173b37; font-size: 11px; }
+    .footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 30px; padding-bottom: 26px; border-bottom: 1px solid rgb(255 255 255 / 13%); }
+    .footer-brand { color: white; }
+    .footer-brand p { max-width: 365px; margin: 12px 0 0; color: #b6c8bd; line-height: 1.8; }
+    .footer-links { display: flex; gap: 20px; color: #d0ddd4; }
+    .footer-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 20px; }
+    .disclaimer { max-width: 790px; margin: 17px 0 0; color: #9bb0a4; font-size: 10px; line-height: 1.8; }
+
+    @media (max-width: 800px) {
+      .wrap { width: min(100% - 38px, 600px); }
+      .section { padding: 78px 0; }
+      .nav { min-height: 64px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-cta { display: none; }
+      .nav-links { position: absolute; top: 63px; right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 19px 16px; border-bottom: 1px solid var(--line); background: var(--paper); }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 4px; }
+      .hero { padding: 61px 0 55px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 4px; }
+      h1 { font-size: clamp(42px, 10vw, 58px); }
+      .hero-copy > p { font-size: 14px; }
+      .hero-art { min-height: 335px; margin-top: 4px; }
+      .sun { width: 70px; height: 70px; }
+      .paper-card { width: 270px; }
+      .art-ground { bottom: 22px; height: 155px; }
+      .floating-note { right: 0; bottom: 40px; }
+      .promise-inner { align-items: flex-start; flex-direction: column; gap: 13px; }
+      .promise-points { flex-wrap: wrap; gap: 11px 19px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 0; }
+      .service-card h3 { margin-top: 15px; }
+      .process-layout, .faq-layout { grid-template-columns: 1fr; gap: 24px; }
+      .process-layout .section-heading { position: static; }
+      .steps { gap: 10px; }
+      .step { min-height: 174px; padding: 18px; }
+      .step h3 { margin-top: 15px; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .guide-feature { min-height: 280px; }
+      .contact { padding: 66px 0; }
+      .contact-panel { grid-template-columns: 1fr; gap: 27px; padding: 27px 21px; }
+      .designer-grid { grid-template-columns: 1fr; }
+      .designer-result { position: static; }
+    }
+    @media (max-width: 430px) {
+      .wrap { width: calc(100% - 32px); }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .hero-actions .button { width: 100%; }
+      .hero-note { align-items: flex-start; font-size: 11px; }
+      .steps { grid-template-columns: 1fr; }
+      .step { min-height: 0; }
+      .step h3 { margin: 12px 0 5px; }
+      .contact-form { grid-template-columns: 1fr; }
+      .field.full, .contact-form .button, .form-status { grid-column: 1; }
+      .design-fields, .coverage-grid { grid-template-columns: 1fr; }
+      .privacy-note { grid-column: 1; }
+      .designer-form .button { grid-column: 1; }
+      .profile-summary { grid-template-columns: 1fr 1fr; }
+      .footer-top { flex-direction: column; }
+      .footer-meta { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <nav class="nav wrap" aria-label="주요 메뉴">
+      <a class="brand" href="#home" aria-label="현대해상 올인(ALL-IN)대리점 홈">
+        <span class="brand-mark">A</span><span>현대해상 올인(ALL-IN)대리점</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="메뉴 열기">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-links">
+        <a href="#services">상담 분야</a>
+        <a href="#process">상담 안내</a>
+        <a href="#guide">보험 이야기</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#designer">간이설계</a>
+      </div>
+      <a class="nav-cta" href="#contact">상담 문의 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">MY INSURANCE, MADE CLEAR</div>
+          <h1>보험은 쉽게,<br><span>선택은 신중하게.</span></h1>
+          <p>어려운 보험 용어부터 내게 필요한 보장까지.<br>차근차근 듣고, 이해한 뒤 결정하실 수 있도록 돕겠습니다.</p>
+          <div class="hero-actions">
+            <a class="button" href="#contact">편하게 상담 문의하기 <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#services">상담 분야 살펴보기</a>
+          </div>
+          <div class="hero-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+            충분히 설명드리고, 가입 여부는 고객님이 결정합니다.
+          </div>
+        </div>
+        <div class="hero-art" aria-label="보장 내용을 꼼꼼히 살펴보는 모습을 표현한 삽화" role="img">
+          <div class="sun"></div><div class="art-ground"></div>
+          <div class="paper-card">
+            <div class="paper-top"><strong>나의 보장 살펴보기</strong><span class="paper-stamp" aria-hidden="true">✓</span></div>
+            <div class="paper-row"><span>현재 가입 내역</span><strong>함께 확인해요</strong></div>
+            <div class="paper-row"><span>필요한 보장</span><strong>하나씩 살펴봐요</strong></div>
+            <div class="paper-row"><span>궁금한 점</span><strong>편하게 물어보세요</strong></div>
+            <div class="paper-check"><span aria-hidden="true">✳</span> 이해하기 쉬운 설명부터</div>
+          </div>
+          <div class="floating-note"><span class="floating-icon" aria-hidden="true">♡</span><span>서두르지 않고<br><b>천천히 함께</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="promise">
+      <div class="wrap promise-inner">
+        <div class="promise-lead">좋은 상담은, 잘 듣는 것부터 시작합니다.</div>
+        <div class="promise-points">
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>쉬운 말로 설명</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>필요한 만큼만 안내</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>충분히 생각한 뒤 결정</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section services" id="services">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">WHAT WE CAN TALK ABOUT</div>
+          <h2>어떤 고민이든,<br>하나씩 같이 살펴봐요.</h2>
+          <p>상담할 주제를 미리 정하지 않아도 괜찮습니다. 지금 궁금한 것부터 편하게 말씀해 주세요.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="M9 12h6m-3-3v6"/></svg></div>
+            <h3>건강·질병 보장</h3>
+            <p>현재 준비된 보장을 확인하고, 궁금한 내용을 이해하기 쉽게 정리해 드립니다.</p>
+            <a class="service-link" href="#contact">이 주제로 문의하기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+            <h3>가족·생활 보장</h3>
+            <p>가족 구성과 생활 단계에 따라 필요한 보장이 무엇인지 함께 살펴봅니다.</p>
+            <a class="service-link" href="#contact">이 주제로 문의하기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-6.5 0-3-1.8-5.3-4.2-7.3.1 2.2-1.1 3.5-2.3 4.1.3-3.6-1.8-7.1-5.1-9.3.2 4-2.4 6.3-2.4 9.8C5 18 8.2 22 12 22Z"/><path d="M10 18c0-1.6 1-2.8 2.2-4.2.2 1.7 1.8 2.4 1.8 4.2 0 1.2-.8 2-2 2s-2-.8-2-2Z"/></svg></div>
+            <h3>화재보험 : 주택, 상가, 공장, 일반</h3>
+            <p>주택·상가·공장·일반 대상별 화재 및 재산 위험 보장 내용을 살펴봅니다.</p>
+            <a class="service-link" href="#contact">이 주제로 문의하기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8m-8 4h8"/></svg></div>
+            <h3>기존 보험 점검</h3>
+            <p>가입한 보험의 보장 내용과 보험료를 확인하고, 중복·공백 여부를 살펴봅니다.</p>
+            <a class="service-link" href="#contact">이 주제로 문의하기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/><path d="m16.5 4.5 3 3"/></svg></div>
+            <h3>보험 리모델링·맞춤 컨설팅</h3>
+            <p>점검 결과를 바탕으로 중복과 부족한 보장을 정리하고, 현재 상황에 맞는 설계를 제안합니다.</p>
+            <a class="service-link" href="#contact">점검 후 상담하기 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="wrap process-layout">
+        <div class="section-heading">
+          <div class="eyebrow">A THOUGHTFUL PROCESS</div>
+          <h2>급하게 권하기보다,<br>꼼꼼하게 듣겠습니다.</h2>
+          <p>보험은 가입만큼 이해가 중요하니까요. 상담부터 결정까지 차분하게 함께합니다.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-number">STEP 01</div><h3>궁금한 점 듣기</h3><p>현재 상황과 상담받고 싶은 내용을 먼저 듣습니다.</p></article>
+          <article class="step"><div class="step-number">STEP 02</div><h3>현재 보장 살펴보기</h3><p>보유하신 계약과 필요에 따라 확인할 항목을 정리합니다.</p></article>
+          <article class="step"><div class="step-number">STEP 03</div><h3>점검 결과 리모델링</h3><p>중복과 부족한 보장을 정리하고, 더 나은 선택지를 쉬운 표로 설명합니다.</p></article>
+          <article class="step"><div class="step-number">STEP 04</div><h3>맞춤 설계 후 결정</h3><p>꼼꼼히 설명드린 뒤 고객님이 충분히 생각하고 가입 여부를 결정합니다.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guide">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">INSURANCE, IN PLAIN KOREAN</div>
+          <h2>어려운 보험 이야기,<br>쉽게 풀어볼게요.</h2>
+          <p>블로그에 쌓인 이야기와 자주 묻는 질문을 바탕으로 보험 정보를 차근차근 나눌 수 있는 공간입니다.</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-feature">
+            <div>
+              <div class="eyebrow">처음 오셨다면</div>
+              <h3>내 보험, 어디서부터 확인하면 좋을까요?</h3>
+              <p>보험 증권에서 먼저 확인하면 좋은 항목과 낯선 용어를 쉬운 말로 정리해 보세요.</p>
+            </div>
+            <a href="#faq">기본 질문 먼저 보기 <span aria-hidden="true">↗</span></a>
+          </article>
+          <div class="guide-list">
+            <article class="guide-item"><div class="guide-tag">기초</div><div><h3>보장 내용, 보험료와 함께 살펴보기</h3><p>내 계약을 읽을 때 확인할 기본 항목</p></div></article>
+            <article class="guide-item"><div class="guide-tag">점검</div><div><h3>보험 점검 전 준비하면 좋은 것</h3><p>상담 전에 미리 챙길 수 있는 자료</p></div></article>
+            <article class="guide-item"><div class="guide-tag">용어</div><div><h3>헷갈리는 보험 용어 천천히 보기</h3><p>약관에서 자주 만나는 표현들</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap faq-layout">
+        <div class="section-heading">
+          <div class="eyebrow">GOOD TO KNOW</div>
+          <h2>상담 전에<br>많이 물어보세요.</h2>
+          <p>결정하기 전에 확인하고 싶은 점은 언제든 질문해 주세요.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>상담만 받아도 괜찮나요?</summary>
+            <p>네. 상담을 통해 내용을 확인하신 뒤 가입 여부는 충분히 생각하고 결정하시면 됩니다. 이 시안의 문의 양식은 실제 접수되지 않습니다.</p>
+          </details>
+          <details>
+            <summary>이미 가입한 보험도 살펴볼 수 있나요?</summary>
+            <p>기존 계약의 보장 내용과 보험료를 확인해 궁금한 점을 정리해 드릴 수 있습니다. 계약 내용은 상품과 약관에 따라 다를 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>상담할 때 어떤 자료가 필요한가요?</summary>
+            <p>상담 주제에 따라 달라질 수 있습니다. 계약 점검이 필요하다면 보험증권 등 관련 자료를 미리 준비하면 도움이 됩니다. 주민등록번호나 금융 비밀번호는 보내지 마세요.</p>
+          </details>
+          <details>
+            <summary>점검 후 보험 리모델링 상담도 가능한가요?</summary>
+            <p>기존 계약의 보장 중복과 부족한 부분을 함께 확인한 뒤, 필요한 경우에만 보장 설계를 제안해 드립니다. 기존 계약 해지 여부와 손해까지 반드시 확인하고 충분히 설명드린 뒤 결정하실 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>보험료나 보장을 바로 안내받을 수 있나요?</summary>
+            <p>보험료와 가입 가능 여부는 상품, 가입 조건, 심사 결과에 따라 달라집니다. 정확한 내용은 해당 보험사의 상품설명서와 약관을 확인해야 합니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section designer" id="designer">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">SELF-DESIGN PREVIEW</div>
+          <h2>기존 보험 점검을 넘어,<br>나만의 간이설계를 만들어보세요.</h2>
+          <p>원하시는 보장 항목을 선택하면 화면에서만 간단한 설계안과 가이드 보험료를 확인할 수 있습니다.</p>
+        </div>
+        <div class="designer-grid">
+          <form class="designer-form" id="design-form">
+            <h3>기본 정보 및 보장 선택</h3>
+            <p class="designer-intro">실제 계약이나 가입을 위한 화면이 아닌, 상담 전 보장 구성을 미리 살펴보는 데모입니다.</p>
+            <div class="design-fields">
+              <div class="field">
+                <label for="design-name">이름</label>
+                <input id="design-name" name="design-name" autocomplete="name" placeholder="이름" required>
+              </div>
+              <div class="field">
+                <label for="design-phone">연락처</label>
+                <input id="design-phone" name="design-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required>
+              </div>
+              <div class="field">
+                <label for="design-carrier">통신사</label>
+                <select id="design-carrier" name="carrier">
+                  <option value="">선택해 주세요</option>
+                  <option>SKT</option>
+                  <option>KT</option>
+                  <option>LG U+</option>
+                  <option>알뜰폰</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="design-birthdate">생년월일</label>
+                <input id="design-birthdate" name="birthdate" type="date" autocomplete="bday" required>
+              </div>
+              <div class="field">
+                <label for="design-gender">성별</label>
+                <select id="design-gender" name="gender" required>
+                  <option value="">선택해 주세요</option>
+                  <option value="남성">남성</option>
+                  <option value="여성">여성</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="design-address">주소</label>
+                <input id="design-address" name="address" autocomplete="street-address" placeholder="시·구·동 또는 상세주소">
+              </div>
+              <div class="field">
+                <label for="design-job">직업</label>
+                <input id="design-job" name="job" autocomplete="organization-title" placeholder="예: 회사원, 자영업">
+              </div>
+              <div class="coverage-grid" aria-label="관심 보장 항목">
+                <label class="coverage-option"><span>상해사망</span><input type="checkbox" name="coverage" value="상해사망" data-cost="8000"></label>
+                <label class="coverage-option"><span>상해후유장해</span><input type="checkbox" name="coverage" value="상해후유장해" data-cost="7000"></label>
+                <label class="coverage-option"><span>질병사망</span><input type="checkbox" name="coverage" value="질병사망" data-cost="10000"></label>
+                <label class="coverage-option"><span>질병후유장해</span><input type="checkbox" name="coverage" value="질병후유장해" data-cost="9000"></label>
+                <label class="coverage-option"><span>암 진단비</span><input type="checkbox" name="coverage" value="암 진단비" data-cost="18000"></label>
+                <label class="coverage-option"><span>뇌·심장 질환</span><input type="checkbox" name="coverage" value="뇌·심장 질환" data-cost="22000"></label>
+                <label class="coverage-option"><span>상해입원 일당</span><input type="checkbox" name="coverage" value="상해입원 일당" data-cost="6000"></label>
+                <label class="coverage-option"><span>상해수술비</span><input type="checkbox" name="coverage" value="상해수술비" data-cost="7000"></label>
+                <label class="coverage-option"><span>질병입원일당</span><input type="checkbox" name="coverage" value="질병입원일당" data-cost="9000"></label>
+                <label class="coverage-option"><span>질병수술비</span><input type="checkbox" name="coverage" value="질병수술비" data-cost="11000"></label>
+                <label class="coverage-option"><span>상해간병인사용일당</span><input type="checkbox" name="coverage" value="상해간병인사용일당" data-cost="8000"></label>
+                <label class="coverage-option"><span>질병간병인사용일당</span><input type="checkbox" name="coverage" value="질병간병인사용일당" data-cost="12000"></label>
+                <label class="coverage-option"><span>암주요치료비</span><input type="checkbox" name="coverage" value="암주요치료비" data-cost="14000"></label>
+                <label class="coverage-option"><span>심뇌주요치료비</span><input type="checkbox" name="coverage" value="심뇌주요치료비" data-cost="16000"></label>
+                <label class="coverage-option"><span>실손 의료비</span><input type="checkbox" name="coverage" value="실손 의료비" data-cost="28000"></label>
+                <label class="coverage-option"><span>운전자보험</span><input type="checkbox" name="coverage" value="운전자보험" data-cost="9000"></label>
+                <label class="coverage-option"><span>화재보험 : 주택</span><input type="checkbox" name="coverage" value="화재보험 : 주택" data-cost="10000"></label>
+                <label class="coverage-option"><span>화재보험 : 상가</span><input type="checkbox" name="coverage" value="화재보험 : 상가" data-cost="15000"></label>
+                <label class="coverage-option"><span>화재보험 : 공장</span><input type="checkbox" name="coverage" value="화재보험 : 공장" data-cost="20000"></label>
+                <label class="coverage-option"><span>화재보험 : 일반</span><input type="checkbox" name="coverage" value="화재보험 : 일반" data-cost="12000"></label>
+              </div>
+              <p class="privacy-note">개인정보 보호를 위해 주민등록번호는 입력받지 않습니다. 생년월일과 성별만으로 연령대별 예시를 계산하며, 입력 정보는 서버로 전송·저장되지 않습니다. 실제 가입 심사나 보험료 산출 기능은 아닙니다.</p>
+              <button class="button" type="submit">간이설계 확인하기 <span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+          <aside class="design-result" aria-live="polite">
+            <div class="design-result-header">
+              <h3>나의 간이설계안</h3>
+              <span class="demo-badge">DEMO</span>
+            </div>
+            <div class="premium-box">
+              <div class="premium-label">선택하신 보장 기준의 월 보험료 예시</div>
+              <div class="premium-options">
+                <div class="premium-option">
+                  <div class="premium-label">30년 납 · 100세 만기<br>(세만기, 비갱신형)</div>
+                  <div class="premium-value"><strong id="premium-level">계산 전</strong><span>/ 월</span></div>
+                </div>
+                <div class="premium-option">
+                  <div class="premium-label">30년 갱신형 · 100세 만기<br>(연만기갱신형)</div>
+                  <div class="premium-value"><strong id="premium-renewable">계산 전</strong><span>/ 월</span></div>
+                </div>
+              </div>
+              <p class="premium-disclaimer">두 금액은 화면 동작을 보여주는 임의 예시로 실제 보험료나 상품 견적이 아닙니다. 실제 보험료·갱신 후 보험료와 가입 가능 여부는 상품, 보장금액, 직업, 건강고지 및 보험사 심사 등에 따라 달라집니다.</p>
+            </div>
+            <div class="result-body">
+              <div class="profile-summary">
+                <div><small>고객</small><strong id="result-name">아직 입력 전</strong></div>
+                <div><small>통신사</small><strong id="result-carrier">미선택</strong></div>
+                <div><small>추정 나이</small><strong id="result-age">확인 전</strong></div>
+              </div>
+              <div class="result-list" id="result-list">
+                <p class="result-empty">보장 항목을 선택하면 여기에 구성 내용이 표시됩니다.</p>
+              </div>
+            </div>
+            <a class="button secondary result-action" id="result-consult" href="#contact">점검 후 상담 문의하기 <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-panel">
+        <div class="contact-copy">
+          <div class="eyebrow">LET'S TALK, AT YOUR PACE</div>
+          <h2>궁금한 것부터<br>편하게 물어보세요.</h2>
+          <p>부담 없이 문의 내용을 남기는 화면 예시입니다.<br>운영 전 실제 상담 연락처와 개인정보 안내를 확인해 주세요.</p>
+          <div class="contact-promise">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+            이 화면에서는 입력 내용이 전송되거나 저장되지 않습니다.
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="field">
+            <label for="visitor-name">성함</label>
+            <input id="visitor-name" name="name" autocomplete="name" placeholder="성함을 입력해 주세요" required>
+          </div>
+          <div class="field">
+            <label for="visitor-phone">연락처</label>
+            <input id="visitor-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="연락 가능한 번호" required>
+          </div>
+          <div class="field full">
+            <label for="visitor-topic">궁금한 내용</label>
+            <select id="visitor-topic" name="topic">
+              <option>상담 분야를 선택해 주세요</option>
+              <option>건강·질병 보장</option>
+              <option>가족·생활 보장</option>
+              <option>화재보험 : 주택</option>
+              <option>화재보험 : 상가</option>
+              <option>화재보험 : 공장</option>
+              <option>화재보험 : 일반</option>
+              <option>기존 보험 점검</option>
+              <option>보험 리모델링·맞춤 컨설팅</option>
+              <option>기타 문의</option>
+            </select>
+          </div>
+          <label class="consent field full"><input type="checkbox" required><span>개인정보 수집·이용 동의 (시안용 체크 항목이며, 실제 운영 시 처리 목적·보유 기간·동의 거부 권리 등을 포함한 정식 안내가 필요합니다.)</span></label>
+          <button class="button" type="submit">문의 내용 확인하기 <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="form-status" role="status">시안 화면이라 입력 내용은 전송되지 않았습니다. 실제 상담을 위해서는 운영자 연락처와 안전한 접수 기능을 연결해야 합니다.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home"><span class="brand-mark">A</span><span>현대해상 올인(ALL-IN)대리점</span></a>
+          <p>보험을 더 쉽게 이해하고 신중하게 선택하실 수 있도록 돕는 상담 공간입니다.</p>
+          <p>경기도 용인시 기흥구 동백3로 11번길 53 리츠타워 6층</p>
+          <p>E-MAIL: <a href="mailto:hty4085@naver.com">hty4085@naver.com</a><br>전용팩스: <a href="tel:05077740808">0507-774-0808</a></p>
+        </div>
+        <div class="footer-links"><a href="#services">상담 분야</a><a href="#faq">자주 묻는 질문</a><a href="#contact">문의</a></div>
+      </div>
+      <p class="disclaimer">본 페이지는 홈페이지 시안입니다. 실제 게시 전 보험대리점 등록 정보, 모집종사자 정보, 취급 상품 및 보험회사, 연락처, 개인정보 처리방침과 광고 심의·표시 관련 내용을 사실에 맞게 확인하고 반영해야 합니다. 보험계약 체결 전 상품설명서 및 약관을 확인하시기 바라며, 보험계약은 예금자보호법에 따라 보호되지 않을 수 있습니다.</p>
+      <div class="footer-meta"><span>© 현대해상 올인(ALL-IN)대리점 · 시안 페이지</span><span>실제 사업자 정보와 상담 채널을 연결해 주세요.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "메뉴 닫기" : "메뉴 열기");
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "메뉴 열기");
+      }
+    });
+    document.querySelector("#contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      document.querySelector("#form-status").classList.add("visible");
+    });
+
+    const birthdateInput = document.querySelector("#design-birthdate");
+    birthdateInput.max = new Date().toISOString().slice(0, 10);
+
+    function getAgeFromBirthdate(value) {
+      if (!value) return null;
+      const [year, month, day] = value.split("-").map(Number);
+      const today = new Date();
+      let age = today.getFullYear() - year;
+      if (today.getMonth() + 1 < month || (today.getMonth() + 1 === month && today.getDate() < day)) age--;
+      return age >= 0 && age <= 120 ? age : null;
+    }
+
+    document.querySelector("#design-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.querySelector("#design-name").value.trim();
+      const carrier = document.querySelector("#design-carrier").value || "미선택";
+      const age = getAgeFromBirthdate(birthdateInput.value);
+      if (age === null) {
+        birthdateInput.setCustomValidity("올바른 생년월일을 입력해 주세요.");
+        birthdateInput.reportValidity();
+        birthdateInput.setCustomValidity("");
+        return;
+      }
+      const selected = [...document.querySelectorAll('input[name="coverage"]:checked')];
+
+      let ageFactor = 0.75;
+      if (age >= 30 && age < 40) ageFactor = 1;
+      else if (age >= 40 && age < 50) ageFactor = 1.25;
+      else if (age >= 50 && age < 60) ageFactor = 1.55;
+      else if (age >= 60) ageFactor = 1.9;
+
+      const basePremium = selected.reduce((sum, input) => sum + Number(input.dataset.cost), 0);
+      const levelPremium = Math.round((basePremium * ageFactor * 1.15) / 100) * 100;
+      const renewablePremium = Math.round((basePremium * ageFactor * 0.7) / 100) * 100;
+      document.querySelector("#premium-level").textContent = selected.length ? `${levelPremium.toLocaleString("ko-KR")}원` : "선택 필요";
+      document.querySelector("#premium-renewable").textContent = selected.length ? `${renewablePremium.toLocaleString("ko-KR")}원` : "선택 필요";
+      document.querySelector("#result-name").textContent = name || "미입력";
+      document.querySelector("#result-carrier").textContent = carrier;
+      document.querySelector("#result-age").textContent = age === null ? "확인 전" : `${age}세`;
+
+      const resultList = document.querySelector("#result-list");
+      if (selected.length) {
+        resultList.innerHTML = selected.map((input) => `
+          <div class="result-row">
+            <span>${input.value}</span>
+            <strong>설계 검토 대상</strong>
+          </div>
+        `).join("");
+      } else {
+        resultList.innerHTML = '<p class="result-empty">보장 항목을 선택하면 여기에 구성 내용이 표시됩니다.</p>';
+      }
+      document.querySelector("#result-consult").classList.add("visible");
+      document.querySelector(".design-result").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  </script>
+</body>
+</html>
